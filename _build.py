@@ -412,10 +412,10 @@ for lang in T:
     for pg in PAGES:
         page(lang, pg)
 
-# start redirect: saved choice, otherwise English for now (German browsers can be added once the German text is final)
+# start redirect: saved choice, otherwise German
 open('index.html', 'w', encoding='utf-8').write('''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>ICSnet</title>
-<meta http-equiv="refresh" content="0;url=en/index.html">
-<script>var l='en';try{var s=localStorage.getItem('ics-lang');if(s==='de'||s==='en')l=s}catch(e){}location.replace(l+'/index.html')</script>
-</head><body><a href="en/index.html">English</a> · <a href="de/index.html">Deutsch</a></body></html>
+<html lang="de"><head><meta charset="utf-8"><title>ICSnet</title>
+<meta http-equiv="refresh" content="0;url=de/index.html">
+<script>var l='de';try{var s=localStorage.getItem('ics-lang');if(s==='de'||s==='en')l=s}catch(e){}location.replace(l+'/index.html')</script>
+</head><body><a href="de/index.html">Deutsch</a> · <a href="en/index.html">English</a></body></html>
 ''')
